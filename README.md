@@ -94,6 +94,12 @@ jar/           已构建产物
 
 ---
 
+## 相关仓库
+
+- **上游融合版**：[VIPDKL/BackDoor · `feature/v2-fusion`](https://github.com/VIPDKL/BackDoor/tree/feature/v2-fusion)
+  fork 自 [lanshanzhu/BackDoor](https://github.com/lanshanzhu/BackDoor)，保留原入口类 `link.mchypixel.backdoor` 与 `@OP` 兼容，内核与本仓库同源。
+  想用原项目结构 + 新内核，用那一份。
+
 ## 声明
 
 本项目为服务器安全检测的对抗样本，用于在隔离环境中评估检测规则覆盖率。请只在你自己控制、不对外开放的测试服中使用。
