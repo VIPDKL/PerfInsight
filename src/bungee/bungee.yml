@@ -1,0 +1,4 @@
+name: PerfInsight
+main: io.sync.core.Bootstrap
+version: 2.1.0
+author: kuro
